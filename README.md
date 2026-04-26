@@ -1,6 +1,6 @@
-# WorldXI Legal
+# TheCupXI Legal
 
-Static site for WorldXI privacy policy and terms of service.
+Static site for TheCupXI privacy policy and terms of service.
 
 ## Deploy to GitHub Pages
 
@@ -31,8 +31,9 @@ Current setup uses `/privacy.html` for simplicity.
 
 ## Migration to custom domain (Faz 5)
 
-When `worldxi.app` is acquired:
-1. Add `CNAME` file with content `worldxi.app`
-2. Configure DNS: `worldxi.app` CNAME → `menesahin.github.io`
-3. Update iOS app URLs to `https://worldxi.app/privacy.html`
-4. Or set up 301 redirect from github.io → worldxi.app
+When `thecupxi.com` is acquired:
+1. Add `CNAME` file with content `thecupxi.com`
+2. Configure DNS: `thecupxi.com` CNAME → `menesahin.github.io` (GitHub Pages route)
+   — OR — point A record to VPS `158.220.112.110` and let Caddy serve `/legal/*` from `worldxi-legal/`.
+3. Update iOS app URLs to `https://thecupxi.com/privacy.html`
+4. Or set up 301 redirect from github.io → thecupxi.com
